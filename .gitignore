@@ -1,0 +1,15 @@
+.venv
+.stremlit.env
+.vscocd
+__pycache__
+*.pyc
+.streamlit/
+
+dist/
+
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
